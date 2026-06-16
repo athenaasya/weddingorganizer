@@ -1,0 +1,5 @@
+temp_download/
+.gemini/
+.DS_Store
+Thumbs.db
+*.log

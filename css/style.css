@@ -1,0 +1,140 @@
+/* Samaradana Custom CSS Stylesheet */
+
+/* Google Material Icons setup */
+.material-symbols-outlined {
+    font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+    display: inline-block;
+    vertical-align: middle;
+}
+
+/* Glassmorphism Navigation */
+.glass-nav {
+    background: rgba(253, 248, 247, 0.75) !important;
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+}
+
+/* Soft shadows for cards and premium layout items */
+.soft-shadow {
+    box-shadow: 0 40px 40px rgba(101, 93, 83, 0.04);
+}
+
+.soft-diffusion {
+    box-shadow: 0 10px 40px -10px rgba(101, 93, 83, 0.08);
+    transition: box-shadow 0.5s ease, transform 0.5s ease;
+}
+
+.soft-diffusion:hover {
+    box-shadow: 0 20px 50px -12px rgba(101, 93, 83, 0.12);
+}
+
+/* Scroll reveal animations */
+.reveal-up {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: opacity 0.8s cubic-bezier(0.16, 1, 0.3, 1), transform 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.reveal-up.active,
+.reveal-up.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* Hero Zoom Animation */
+.hero-zoom {
+    animation: slowZoom 20s infinite alternate cubic-bezier(0.25, 0.46, 0.45, 0.94);
+}
+
+@keyframes slowZoom {
+    from { transform: scale(1); }
+    to { transform: scale(1.08); }
+}
+
+/* Image zoom inside containers */
+.image-zoom-container {
+    overflow: hidden;
+}
+
+.image-zoom-container img {
+    transition: transform 0.8s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+}
+
+.image-zoom-container:hover img {
+    transform: scale(1.05);
+}
+
+/* Gold Border Hover Expanding Effect */
+.border-expand,
+.gold-border-hover {
+    position: relative;
+}
+
+.border-expand::after,
+.gold-border-hover::after {
+    content: '';
+    position: absolute;
+    bottom: -2px;
+    left: 0;
+    width: 0;
+    height: 1px;
+    background-color: #C8A86B;
+    transition: width 0.3s ease;
+}
+
+.border-expand:hover::after,
+.gold-border-hover:hover::after {
+    width: 100%;
+}
+
+/* Asymmetric Layout Gallery */
+.asymmetric-gallery {
+    display: grid;
+    grid-template-columns: 1.5fr 1fr;
+    gap: 24px;
+}
+
+@media (max-width: 768px) {
+    .asymmetric-gallery {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* Masonry Grid (Portfolio) */
+.masonry-grid {
+    column-count: 1;
+    column-gap: 24px;
+}
+
+@media (min-width: 768px) {
+    .masonry-grid {
+        column-count: 2;
+    }
+}
+
+@media (min-width: 1024px) {
+    .masonry-grid {
+        column-count: 3;
+    }
+}
+
+.masonry-item {
+    break-inside: avoid;
+    margin-bottom: 24px;
+    transition: transform 0.5s ease, opacity 0.5s ease;
+}
+
+/* Active filter state */
+.filter-pill.active {
+    color: #605e5b !important;
+    border-bottom: 1.5px solid #C8A86B;
+}
+
+/* Hide scrollbars but keep functionality */
+.scrollbar-hide::-webkit-scrollbar {
+    display: none;
+}
+.scrollbar-hide {
+    -ms-overflow-style: none;  /* IE and Edge */
+    scrollbar-width: none;  /* Firefox */
+}

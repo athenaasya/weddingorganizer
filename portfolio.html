@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html class="light" lang="id">
+<head>
+    <meta charset="utf-8"/>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+    <title>Portofolio | Samaradana Wedding Organizer</title>
+    
+    <!-- Tailwind CSS CDN with plugins -->
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    
+    <!-- Google Fonts & Material Symbols -->
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&amp;family=Inter:wght@300;400;500;600&amp;display=swap" rel="stylesheet"/>
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+    
+    <!-- Consolidated custom stylesheet -->
+    <link rel="stylesheet" href="css/style.css"/>
+
+    <!-- Tailwind Configuration -->
+    <script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "outline": "#79776f",
+                    "inverse-primary": "#c9c6c1",
+                    "on-error": "#ffffff",
+                    "secondary-fixed-dim": "#cfc5b8",
+                    "error-container": "#ffdad6",
+                    "secondary-fixed": "#ece1d4",
+                    "on-surface-variant": "#484740",
+                    "surface-container-high": "#ebe7e6",
+                    "on-tertiary-fixed-variant": "#484648",
+                    "on-tertiary-container": "#716e70",
+                    "surface-tint": "#605e5b",
+                    "primary-fixed": "#e6e2dd",
+                    "on-secondary": "#ffffff",
+                    "primary-container": "#f8f4ef",
+                    "surface-dim": "#ddd9d8",
+                    "error": "#ba1a1a",
+                    "inverse-on-surface": "#f4f0ef",
+                    "on-primary-fixed-variant": "#484743",
+                    "on-tertiary-fixed": "#1c1b1d",
+                    "outline-variant": "#c9c6bd",
+                    "surface-container-low": "#f7f3f1",
+                    "primary": "#605e5b",
+                    "inverse-surface": "#313030",
+                    "secondary": "#655d53",
+                    "surface-container": "#f1edec",
+                    "on-surface": "#1c1b1b",
+                    "on-primary": "#ffffff",
+                    "tertiary": "#605e5f",
+                    "tertiary-container": "#f8f3f5",
+                    "surface-container-highest": "#e5e2e0",
+                    "background": "#fdf8f7",
+                    "surface": "#fdf8f7",
+                    "on-background": "#1c1b1b",
+                    "on-secondary-fixed-variant": "#4c463c",
+                    "surface-variant": "#e5e2e0",
+                    "on-secondary-fixed": "#201b13",
+                    "on-primary-container": "#716f6b",
+                    "on-secondary-container": "#696157",
+                    "secondary-container": "#e9ded1",
+                    "on-primary-fixed": "#1c1c19",
+                    "surface-container-lowest": "#ffffff",
+                    "on-tertiary": "#ffffff",
+                    "surface-bright": "#fdf8f7",
+                    "on-error-container": "#93000a",
+                    "tertiary-fixed-dim": "#c9c5c7",
+                    "primary-fixed-dim": "#c9c6c1",
+                    "tertiary-fixed": "#e6e1e3",
+                    "accent-gold": "#C8A86B"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "xs": "4px",
+                    "lg": "48px",
+                    "container-max": "1280px",
+                    "xl": "80px",
+                    "md": "24px",
+                    "base": "8px",
+                    "gutter": "24px",
+                    "margin-mobile": "20px",
+                    "sm": "12px"
+            },
+            "fontFamily": {
+                    "headline-lg": ["Playfair Display"],
+                    "headline-md": ["Playfair Display"],
+                    "body-md": ["Inter"],
+                    "label-md": ["Inter"],
+                    "label-sm": ["Inter"],
+                    "body-lg": ["Inter"],
+                    "display-lg": ["Playfair Display"],
+                    "display-lg-mobile": ["Playfair Display"]
+            },
+            "fontSize": {
+                    "headline-lg": ["48px", {"lineHeight": "1.2", "fontWeight": "500"}],
+                    "headline-md": ["32px", {"lineHeight": "1.3", "fontWeight": "500"}],
+                    "body-md": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                    "label-md": ["14px", {"lineHeight": "1.4", "letterSpacing": "0.08em", "fontWeight": "500"}],
+                    "label-sm": ["12px", {"lineHeight": "1.4", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                    "body-lg": ["18px", {"lineHeight": "1.6", "letterSpacing": "0.01em", "fontWeight": "400"}],
+                    "display-lg": ["64px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "600"}],
+                    "display-lg-mobile": ["40px", {"lineHeight": "1.2", "letterSpacing": "-0.01em", "fontWeight": "600"}]
+            }
+          },
+        },
+      }
+    </script>
+</head>
+<body class="bg-background text-on-surface selection:bg-[#C8A86B]/30">
+
+    <!-- Top Navigation Placeholder -->
+    <nav id="navbar-container" class="fixed top-0 w-full z-50 border-b-[0.5px] border-outline-variant/30 glass-nav shadow-sm"></nav>
+
+    <!-- Main Content -->
+    <main class="pt-32">
+        <!-- 1. Header Section -->
+        <section class="max-w-container-max mx-auto px-gutter mb-xl text-center reveal-up">
+            <span class="text-accent-gold font-label-md uppercase tracking-[0.2em] mb-4 block">Portofolio</span>
+            <h1 class="font-display-lg text-display-lg-mobile md:text-display-lg mb-md max-w-3xl mx-auto">Our Masterpieces</h1>
+            <div class="w-24 h-[1px] bg-outline-variant/30 mx-auto mb-lg"></div>
+            <p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl mx-auto italic">
+                Kumpulan momen sakral dan megah yang dikurasi khusus untuk menginspirasi hari bahagia Anda.
+            </p>
+        </section>
+
+        <!-- 2. Filter Bar Section -->
+        <section class="max-w-container-max mx-auto px-gutter mb-xl reveal-up" style="transition-delay: 100ms;">
+            <div class="flex gap-4 overflow-x-auto pb-4 border-b border-outline-variant/20 scrollbar-hide">
+                <button class="filter-pill active font-label-md text-label-md uppercase tracking-widest text-primary pb-2 border-b-2 border-accent-gold whitespace-nowrap">All Works</button>
+                <button class="filter-pill font-label-md text-label-md uppercase tracking-widest text-on-surface-variant hover:text-primary pb-2 whitespace-nowrap">Adat Jawa</button>
+                <button class="filter-pill font-label-md text-label-md uppercase tracking-widest text-on-surface-variant hover:text-primary pb-2 whitespace-nowrap">Muslim Wedding</button>
+                <button class="filter-pill font-label-md text-label-md uppercase tracking-widest text-on-surface-variant hover:text-primary pb-2 whitespace-nowrap">Modern Wedding</button>
+                <button class="filter-pill font-label-md text-label-md uppercase tracking-widest text-on-surface-variant hover:text-primary pb-2 whitespace-nowrap">Indoor</button>
+                <button class="filter-pill font-label-md text-label-md uppercase tracking-widest text-on-surface-variant hover:text-primary pb-2 whitespace-nowrap">Outdoor</button>
+            </div>
+        </section>
+
+        <!-- 3. Masonry Gallery Section -->
+        <section class="max-w-container-max mx-auto px-gutter mb-xl">
+            <div class="masonry-grid">
+                <!-- Item 1: Adat Jawa -->
+                <div class="masonry-item bg-surface border border-outline-variant/20 rounded-xl overflow-hidden shadow-sm group reveal-up">
+                    <div class="relative overflow-hidden aspect-[4/5] image-zoom-container">
+                        <img class="w-full h-full object-cover" alt="The Royal Heritage of Adisti &amp; Reza" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDf8SIAor9n_mw5Uj7TrpQsMXr3lUlJcjN-9f6_o647lP7AWQOPpij72IhsaVkYitt6v4ClAYiB_wzOonzYujbKB0gXutyZtKmApCD4yXp7wTsGUfCSRnSZg-kboS9BwPXvbeaQdrJ9b6nGs4Zv9w4zjGJdIg392GcjQLyTF8zFzRfa4ogHBp24Rgph28OQyQUi56pC2N5yAn1QQE9rFae3voZxRaSRzmRh40hcgid8Mb2s7F8C6JMIk_H-HE_2PbOcFLhu9wnGFjc"/>
+                        <div class="absolute top-4 left-4 bg-white/80 backdrop-blur-sm py-1 px-3 rounded-full shadow-sm">
+                            <span class="text-[10px] font-label-sm uppercase tracking-widest text-secondary-fixed-dim font-medium text-on-secondary-fixed-variant">Adat Jawa • Keraton Palace</span>
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <h4 class="font-headline-md text-headline-md !text-body-lg font-medium group-hover:text-accent-gold transition-colors duration-300">The Royal Heritage</h4>
+                        <p class="text-xs text-on-surface-variant mt-2 font-light">Mewujudkan kemegahan adat Keraton Jawa yang diselenggarakan secara sakral dan prestisius.</p>
+                    </div>
+                </div>
+
+                <!-- Item 2: Outdoor Modern -->
+                <div class="masonry-item bg-surface border border-outline-variant/20 rounded-xl overflow-hidden shadow-sm group reveal-up" style="transition-delay: 100ms;">
+                    <div class="relative overflow-hidden aspect-[3/4] image-zoom-container">
+                        <img class="w-full h-full object-cover" alt="Ethereal Valley of Sarah &amp; Kevin" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDaWnImmNgDk-R7onxylzpffBKXZCeyPqs9VjlhYTrCcat3U_W0cZ2fIqGQ678lCXWTFmf4jEAvKcu5v9Z6gvJtot0vKrL97jXK9QvXYbVpfc5zdGLQJsTfVA7cX-afPejF8hjsBNc6m38OwSPtR5ovqn88oIATOm2yPX48Iw1bQzIrN3C1WC4TUueKSHT0xGZIlby660e9GMbyhgWqi7WmticJAwQHzGSCFbj8-gq7iRICs1FviRjr_LDWtKiX6Lgy_0TyKCHPuCk"/>
+                        <div class="absolute top-4 left-4 bg-white/80 backdrop-blur-sm py-1 px-3 rounded-full shadow-sm">
+                            <span class="text-[10px] font-label-sm uppercase tracking-widest text-secondary-fixed-dim font-medium text-on-secondary-fixed-variant">Outdoor • Modern Wedding</span>
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <h4 class="font-headline-md text-headline-md !text-body-lg font-medium group-hover:text-accent-gold transition-colors duration-300">Ethereal Valley</h4>
+                        <p class="text-xs text-on-surface-variant mt-2 font-light">Resepsi minimalis berlatar belakang pegunungan dengan atmosfer romantis dan intim.</p>
+                    </div>
+                </div>
+
+                <!-- Item 3: Muslim Intimate -->
+                <div class="masonry-item bg-surface border border-outline-variant/20 rounded-xl overflow-hidden shadow-sm group reveal-up" style="transition-delay: 200ms;">
+                    <div class="relative overflow-hidden aspect-[1/1] image-zoom-container">
+                        <img class="w-full h-full object-cover" alt="Serene Vows of Nisa &amp; Fikri" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC5WaBvHQs4nXj3CG3Y3ecXhW6i0Wyq4Sy9YN2kGf2u5RN6skkdNIl1ZufaQWNw4RvwdyzZlDUZiRn2i1cWstENYewVyA6tKNI6tXYboeYn1_fwnjYKEfOVE7qcrNTwKzCPgD_OHmoC31B9nID7ucg9kFK6CCByHLo1xqa-h_g2yYnizcPmT7HkcqGTrhhZj7F0A7Z9PAZbBNNDIpl13eJMfl9wOF6BRFkntrq9HUOlllzrwPITIu-GjIU8UKzyAv1ghheTtKxwEe8"/>
+                        <div class="absolute top-4 left-4 bg-white/80 backdrop-blur-sm py-1 px-3 rounded-full shadow-sm">
+                            <span class="text-[10px] font-label-sm uppercase tracking-widest text-secondary-fixed-dim font-medium text-on-secondary-fixed-variant">Muslim Wedding • Intimate</span>
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <h4 class="font-headline-md text-headline-md !text-body-lg font-medium group-hover:text-accent-gold transition-colors duration-300">Serene Vows</h4>
+                        <p class="text-xs text-on-surface-variant mt-2 font-light">Prosesi ijab kabul khidmat berselimut dekorasi bunga putih murni yang elegan.</p>
+                    </div>
+                </div>
+
+                <!-- Item 4: Indoor Modern -->
+                <div class="masonry-item bg-surface border border-outline-variant/20 rounded-xl overflow-hidden shadow-sm group reveal-up" style="transition-delay: 300ms;">
+                    <div class="relative overflow-hidden aspect-[4/5] image-zoom-container">
+                        <img class="w-full h-full object-cover" alt="Starlit Gala of Laras &amp; Dito" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCEpIvPlNJhdTBtoq4_gJ574UN3WKsIPOy1JB27d33hC4cFfLq7t4BfUaFN6O5xKns2CAQHvOFAoduOZYJcH-JZw_lJ9Rk1jwJeydQyvnrGU5KGerZ4JSeSaqHaJlL7TZaMNzqHJmbw5leC01n8eZ1jih0wWChGlo_fc4gWf1OlBxXsoUyGNo7fiFdP-viR6vcQx1t7Vil0piub4u4ggj699mJD9Si4sxie1dB5OxMW8FETQ0QnzN1N7U3HIzQBFLyAW4_Ugp4zD4o"/>
+                        <div class="absolute top-4 left-4 bg-white/80 backdrop-blur-sm py-1 px-3 rounded-full shadow-sm">
+                            <span class="text-[10px] font-label-sm uppercase tracking-widest text-secondary-fixed-dim font-medium text-on-secondary-fixed-variant">Indoor • Modern Wedding</span>
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <h4 class="font-headline-md text-headline-md !text-body-lg font-medium group-hover:text-accent-gold transition-colors duration-300">Starlit Gala</h4>
+                        <p class="text-xs text-on-surface-variant mt-2 font-light">Resepsi megah ballroom hotel berpendar ribuan lampu gantung kristal yang magis.</p>
+                    </div>
+                </div>
+
+                <!-- Item 5: Outdoor Destination -->
+                <div class="masonry-item bg-surface border border-outline-variant/20 rounded-xl overflow-hidden shadow-sm group reveal-up" style="transition-delay: 400ms;">
+                    <div class="relative overflow-hidden aspect-[3/4] image-zoom-container">
+                        <img class="w-full h-full object-cover" alt="Oceanic Whisper of Nadine &amp; Marcel" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDFTwsgiVPG1FuEbAW6gV2qfqu7EIjCxfJ7BpB6p5FgJoi-_NPIj2Qze8Z-Iu581JradHZKwtPl1i-GOy93guoWXPHZ5Cm8Ck4AImomcWQrWafBv4vjp72oBgHA3B1njn3KuQxKc6PJFdsCAoJ3BKdsM4IiBkY34gH7wyIQOkKb5jRzg-pcnJpvZiOZOyyk1jMV92jvygObP97yODSFABSc0hyiYqQPMPbg6X9LMuUVeHhvJA8RHV_y4ey-_jbLbDcO8xcF7XTGOMw"/>
+                        <div class="absolute top-4 left-4 bg-white/80 backdrop-blur-sm py-1 px-3 rounded-full shadow-sm">
+                            <span class="text-[10px] font-label-sm uppercase tracking-widest text-secondary-fixed-dim font-medium text-on-secondary-fixed-variant">Outdoor • Destination Wedding</span>
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <h4 class="font-headline-md text-headline-md !text-body-lg font-medium group-hover:text-accent-gold transition-colors duration-300">Oceanic Whisper</h4>
+                        <p class="text-xs text-on-surface-variant mt-2 font-light">Pernikahan butik tepi pantai Bali, menghadirkan senja yang memeluk ikrar janji suci.</p>
+                    </div>
+                </div>
+
+                <!-- Item 6: Adat Jawa Details -->
+                <div class="masonry-item bg-surface border border-outline-variant/20 rounded-xl overflow-hidden shadow-sm group reveal-up" style="transition-delay: 500ms;">
+                    <div class="relative overflow-hidden aspect-[1/1] image-zoom-container">
+                        <img class="w-full h-full object-cover" alt="Golden Traditions of Adisti &amp; Reza" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCUzW3UqPh3U7tEU8ZCyThseMU-EY2a_rCDVyV40BYek4YoXFKn_7Met9piN4bx4e9Xs4pNak9-hM5QEwES5nm6QDzMZuoDIiSKVitt-De12N2Kd3-7gh3cWdqz-mIuwHiCV3dedDA14-701dPAxq_bow-nDALITvAKUVkHkdtfd4Wv_YtAuv4-2Uc51TVkx54Il0kIIL-6V_xCNzJbW2wBYNZO2vhQ4p-vtJXc0cDO3UCsV9MBe_AnLrdqcOeVmork9xoPr-cTSfg"/>
+                        <div class="absolute top-4 left-4 bg-white/80 backdrop-blur-sm py-1 px-3 rounded-full shadow-sm">
+                            <span class="text-[10px] font-label-sm uppercase tracking-widest text-secondary-fixed-dim font-medium text-on-secondary-fixed-variant">Adat Jawa • Details</span>
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <h4 class="font-headline-md text-headline-md !text-body-lg font-medium group-hover:text-accent-gold transition-colors duration-300">Golden Traditions</h4>
+                        <p class="text-xs text-on-surface-variant mt-2 font-light">Sorotan artistik pada detail dekorasi gebyok emas kembar serta sesaji adat yang agung.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 4. Load More Button Section -->
+        <section class="max-w-container-max mx-auto px-gutter mb-xl text-center reveal-up">
+            <button class="border border-outline-variant hover:border-primary text-secondary font-label-md text-label-md uppercase tracking-widest py-4 px-10 rounded-full hover:bg-surface-container-low transition-all">
+                Load More Masterpieces
+            </button>
+        </section>
+    </main>
+
+    <!-- Footer Placeholder -->
+    <footer id="footer-container" class="bg-surface-container-low py-xl"></footer>
+
+    <!-- WhatsApp Floating Button -->
+    <div class="fixed bottom-6 right-6 z-50">
+        <a class="bg-primary text-on-primary p-4 rounded-full flex items-center justify-center shadow-xl hover:scale-110 transition-transform duration-300 animate-bounce" href="https://wa.me/62215558899" target="_blank" rel="noopener noreferrer">
+            <span class="material-symbols-outlined" data-weight="fill">chat</span>
+        </a>
+    </div>
+
+    <!-- Scripts -->
+    <script src="js/components.js"></script>
+    <script src="js/app.js"></script>
+</body>
+</html>

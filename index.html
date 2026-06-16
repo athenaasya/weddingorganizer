@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html class="light" lang="id">
+<head>
+    <meta charset="utf-8"/>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+    <title>Samaradana Wedding Organizer | Mewujudkan Pernikahan Impian</title>
+    
+    <!-- Tailwind CSS CDN with plugins -->
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    
+    <!-- Google Fonts & Material Symbols -->
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&amp;family=Inter:wght@100..900&amp;display=swap" rel="stylesheet"/>
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+    
+    <!-- Consolidated custom stylesheet -->
+    <link rel="stylesheet" href="css/style.css"/>
+
+    <!-- Tailwind Configuration -->
+    <script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                "outline": "#79776f",
+                "inverse-primary": "#c9c6c1",
+                "on-error": "#ffffff",
+                "secondary-fixed-dim": "#cfc5b8",
+                "error-container": "#ffdad6",
+                "secondary-fixed": "#ece1d4",
+                "on-surface-variant": "#484740",
+                "surface-container-high": "#ebe7e6",
+                "on-tertiary-fixed-variant": "#484648",
+                "on-tertiary-container": "#716e70",
+                "surface-tint": "#605e5b",
+                "primary-fixed": "#e6e2dd",
+                "on-secondary": "#ffffff",
+                "primary-container": "#f8f4ef",
+                "surface-dim": "#ddd9d8",
+                "error": "#ba1a1a",
+                "inverse-on-surface": "#f4f0ef",
+                "on-primary-fixed-variant": "#484743",
+                "on-tertiary-fixed": "#1c1b1d",
+                "outline-variant": "#c9c6bd",
+                "surface-container-low": "#f7f3f1",
+                "primary": "#605e5b",
+                "inverse-surface": "#313030",
+                "secondary": "#655d53",
+                "surface-container": "#f1edec",
+                "on-surface": "#1c1b1b",
+                "on-primary": "#ffffff",
+                "tertiary": "#605e5f",
+                "tertiary-container": "#f8f3f5",
+                "surface-container-highest": "#e5e2e0",
+                "background": "#fdf8f7",
+                "surface": "#fdf8f7",
+                "on-background": "#1c1b1b",
+                "on-secondary-fixed-variant": "#4c463c",
+                "surface-variant": "#e5e2e0",
+                "on-secondary-fixed": "#201b13",
+                "on-primary-container": "#716f6b",
+                "on-secondary-container": "#696157",
+                "secondary-container": "#e9ded1",
+                "on-primary-fixed": "#1c1c19",
+                "surface-container-lowest": "#ffffff",
+                "on-tertiary": "#ffffff",
+                "surface-bright": "#fdf8f7",
+                "on-error-container": "#93000a",
+                "tertiary-fixed-dim": "#c9c5c7",
+                "primary-fixed-dim": "#c9c6c1",
+                "tertiary-fixed": "#e6e1e3",
+                "accent-gold": "#C8A86B"
+            },
+            "borderRadius": {
+                "DEFAULT": "0.25rem",
+                "lg": "0.5rem",
+                "xl": "0.75rem",
+                "full": "9999px"
+            },
+            "spacing": {
+                "xs": "4px",
+                "lg": "48px",
+                "container-max": "1280px",
+                "xl": "80px",
+                "md": "24px",
+                "base": "8px",
+                "gutter": "24px",
+                "margin-mobile": "20px",
+                "sm": "12px"
+            },
+            "fontFamily": {
+                "headline-lg": ["Playfair Display"],
+                "headline-md": ["Playfair Display"],
+                "body-md": ["Inter"],
+                "label-md": ["Inter"],
+                "label-sm": ["Inter"],
+                "body-lg": ["Inter"],
+                "display-lg": ["Playfair Display"],
+                "display-lg-mobile": ["Playfair Display"]
+            },
+            "fontSize": {
+                "headline-lg": ["48px", {"lineHeight": "1.2", "fontWeight": "500"}],
+                "headline-md": ["32px", {"lineHeight": "1.3", "fontWeight": "500"}],
+                "body-md": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                "label-md": ["14px", {"lineHeight": "1.4", "letterSpacing": "0.08em", "fontWeight": "500"}],
+                "label-sm": ["12px", {"lineHeight": "1.4", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                "body-lg": ["18px", {"lineHeight": "1.6", "letterSpacing": "0.01em", "fontWeight": "400"}],
+                "display-lg": ["64px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "600"}],
+                "display-lg-mobile": ["40px", {"lineHeight": "1.2", "letterSpacing": "-0.01em", "fontWeight": "600"}]
+            }
+          },
+        },
+      }
+    </script>
+</head>
+<body class="bg-background text-on-surface font-body-md selection:bg-accent-gold/30">
+
+    <!-- Top Navigation Placeholder -->
+    <nav id="navbar-container" class="fixed top-0 w-full z-50 border-b-[0.5px] border-outline-variant/30 glass-nav shadow-sm"></nav>
+
+    <!-- Hero Section -->
+    <section class="relative h-screen w-full overflow-hidden flex items-center justify-center">
+        <div class="absolute inset-0">
+            <img class="w-full h-full object-cover hero-zoom" alt="Javanese Royal Wedding Reception" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCUzW3UqPh3U7tEU8ZCyThseMU-EY2a_rCDVyV40BYek4YoXFKn_7Met9piN4bx4e9Xs4pNak9-hM5QEwES5nm6QDzMZuoDIiSKVitt-De12N2Kd3-7gh3cWdqz-mIuwHiCV3dedDA14-701dPAxq_bow-nDALITvAKUVkHkdtfd4Wv_YtAuv4-2Uc51TVkx54Il0kIIL-6V_xCNzJbW2wBYNZO2vhQ4p-vtJXc0cDO3UCsV9MBe_AnLrdqcOeVmork9xoPr-cTSfg"/>
+            <div class="absolute inset-0 bg-black/30"></div>
+        </div>
+        <div class="relative z-10 text-center px-gutter max-w-4xl">
+            <h1 class="font-display-lg text-display-lg-mobile md:text-display-lg text-white mb-8 reveal-up">
+                Mewujudkan Pernikahan Impian yang Abadi dan Elegan
+            </h1>
+            <div class="flex flex-col md:flex-row items-center justify-center gap-6 reveal-up" style="transition-delay: 200ms;">
+                <a href="contact.html" class="w-full md:w-auto bg-[#C8A86B] text-on-surface font-label-md text-label-md uppercase tracking-widest py-4 px-10 rounded-full shadow-xl hover:scale-105 transition-transform text-center">
+                    Konsultasi Sekarang
+                </a>
+                <a href="portfolio.html" class="w-full md:w-auto text-white border-b border-white/50 font-label-md text-label-md uppercase tracking-widest py-2 px-4 hover:border-white transition-all text-center">
+                    Lihat Portofolio
+                </a>
+            </div>
+        </div>
+        <!-- Scroll Indicator -->
+        <div class="absolute bottom-10 left-1/2 -translate-x-1/2 text-white/70 animate-bounce">
+            <span class="material-symbols-outlined text-4xl">keyboard_double_arrow_down</span>
+        </div>
+    </section>
+
+    <!-- About Preview -->
+    <section class="py-xl bg-surface">
+        <div class="max-w-container-max mx-auto px-gutter grid grid-cols-1 md:grid-cols-2 gap-xl items-center">
+            <div class="relative reveal-up">
+                <div class="aspect-[4/5] rounded-[24px] overflow-hidden soft-shadow image-zoom-container">
+                    <img class="w-full h-full object-cover" alt="Luxury minimalist wedding table setting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBaWnImmNgDk-R7onxylzpffBKXZCeyPqs9VjlhYTrCcat3U_W0cZ2fIqGQ678lCXWTFmf4jEAvKcu5v9Z6gvJtot0vKrL97jXK9QvXYbVpfc5zdGLQJsTfVA7cX-afPejF8hjsBNc6m38OwSPtR5ovqn88oIATOm2yPX48Iw1bQzIrN3C1WC4TUueKSHT0xGZIlby660e9GMbyhgWqi7WmticJAwQHzGSCFbj8-gq7iRICs1FviRjr_LDWtKiX6Lgy_0TyKCHPuCk"/>
+                </div>
+                <div class="absolute -bottom-6 -right-6 bg-accent-gold p-8 rounded-2xl hidden md:block">
+                    <p class="font-headline-md text-white text-4xl">10+</p>
+                    <p class="text-white/80 text-label-sm uppercase tracking-widest">Tahun Pengalaman</p>
+                </div>
+            </div>
+            <div class="reveal-up" style="transition-delay: 200ms;">
+                <span class="text-accent-gold font-label-md uppercase tracking-[0.2em] mb-4 block">Tentang Kami</span>
+                <h2 class="font-headline-lg text-headline-lg mb-6">Dedikasi untuk Tradisi dan Kemewahan</h2>
+                <p class="text-on-surface-variant text-body-lg mb-8 leading-relaxed">
+                    Samaradana hadir sebagai kompas bagi Anda yang mendambakan perayaan sakral yang memadukan keagungan tradisi Nusantara dengan sentuhan modernitas yang prestisius. Kami memahami bahwa setiap detail adalah doa, dan setiap momen adalah warisan.
+                </p>
+                <a class="inline-block text-secondary font-label-md uppercase tracking-widest border-expand pb-1" href="about.html">Pelajari Visi Kami</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="py-xl bg-surface-container-low">
+        <div class="max-w-container-max mx-auto px-gutter text-center mb-xl reveal-up">
+            <span class="text-accent-gold font-label-md uppercase tracking-[0.2em] mb-4 block">Layanan Kami</span>
+            <h2 class="font-headline-lg text-headline-lg">Pendampingan Sempurna di Setiap Langkah</h2>
+        </div>
+        <div class="max-w-container-max mx-auto px-gutter grid grid-cols-1 md:grid-cols-3 gap-md">
+            <!-- Wedding Planner -->
+            <div class="group bg-surface p-10 rounded-[24px] soft-shadow hover:-translate-y-2 transition-all duration-500 reveal-up">
+                <div class="w-16 h-16 bg-primary-container rounded-full flex items-center justify-center mb-8 text-accent-gold">
+                    <span class="material-symbols-outlined text-4xl">auto_awesome</span>
+                </div>
+                <h3 class="font-headline-md text-headline-md mb-4">Wedding Planner</h3>
+                <p class="text-on-surface-variant mb-6">Perencanaan komprehensif mulai dari konsep awal, pemilihan vendor elite, hingga manajemen anggaran secara detail.</p>
+                <ul class="space-y-3 mb-8">
+                    <li class="flex items-center gap-2 text-sm text-secondary">
+                        <span class="material-symbols-outlined text-accent-gold text-lg">check_circle</span>
+                        Moodboard &amp; Konsep Kreatif
+                    </li>
+                    <li class="flex items-center gap-2 text-sm text-secondary">
+                        <span class="material-symbols-outlined text-accent-gold text-lg">check_circle</span>
+                        Vendor Matchmaking
+                    </li>
+                </ul>
+            </div>
+            <!-- Wedding Organizer -->
+            <div class="group bg-surface p-10 rounded-[24px] soft-shadow hover:-translate-y-2 transition-all duration-500 reveal-up" style="transition-delay: 100ms;">
+                <div class="w-16 h-16 bg-primary-container rounded-full flex items-center justify-center mb-8 text-accent-gold">
+                    <span class="material-symbols-outlined text-4xl">event_available</span>
+                </div>
+                <h3 class="font-headline-md text-headline-md mb-4">Wedding Organizer</h3>
+                <p class="text-on-surface-variant mb-6">Eksekusi hari bahagia yang mulus dengan koordinasi profesional untuk memastikan setiap detik berjalan sesuai rencana.</p>
+                <ul class="space-y-3 mb-8">
+                    <li class="flex items-center gap-2 text-sm text-secondary">
+                        <span class="material-symbols-outlined text-accent-gold text-lg">check_circle</span>
+                        On-the-day Coordination
+                    </li>
+                    <li class="flex items-center gap-2 text-sm text-secondary">
+                        <span class="material-symbols-outlined text-accent-gold text-lg">check_circle</span>
+                        Time Management Specialist
+                    </li>
+                </ul>
+            </div>
+            <!-- Specialized Services -->
+            <div class="group bg-surface p-10 rounded-[24px] soft-shadow hover:-translate-y-2 transition-all duration-500 reveal-up" style="transition-delay: 200ms;">
+                <div class="w-16 h-16 bg-primary-container rounded-full flex items-center justify-center mb-8 text-accent-gold">
+                    <span class="material-symbols-outlined text-4xl">castle</span>
+                </div>
+                <h3 class="font-headline-md text-headline-md mb-4">Specialized Ceremony</h3>
+                <p class="text-on-surface-variant mb-6">Keahlian khusus dalam prosesi adat Javanese Royal, Muslim Premium, dan upacara adat Nusantara lainnya.</p>
+                <ul class="space-y-3 mb-8">
+                    <li class="flex items-center gap-2 text-sm text-secondary">
+                        <span class="material-symbols-outlined text-accent-gold text-lg">check_circle</span>
+                        Pakar Protokol Adat
+                    </li>
+                    <li class="flex items-center gap-2 text-sm text-secondary">
+                        <span class="material-symbols-outlined text-accent-gold text-lg">check_circle</span>
+                        Curated Heritage Decor
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Highlight -->
+    <section class="py-xl overflow-hidden">
+        <div class="max-w-container-max mx-auto px-gutter flex flex-col md:flex-row justify-between items-end mb-xl reveal-up">
+            <div class="max-w-2xl">
+                <span class="text-accent-gold font-label-md uppercase tracking-[0.2em] mb-4 block">Portofolio</span>
+                <h2 class="font-headline-lg text-headline-lg">Kisah Cinta yang Terukir Indah</h2>
+            </div>
+            <a class="hidden md:block text-secondary font-label-md uppercase tracking-widest border-expand pb-1" href="portfolio.html">Lihat Semua Galeri</a>
+        </div>
+        <div class="max-w-container-max mx-auto px-gutter">
+            <div class="grid grid-cols-12 gap-gutter">
+                <div class="col-span-12 md:col-span-8 h-[600px] rounded-[24px] overflow-hidden group reveal-up relative">
+                    <img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-1000" alt="Timeless candlelit wedding hall" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDf8SIAor9n_mw5Uj7TrpQsMXr3lUlJcjN-9f6_o647lP7AWQOPpij72IhsaVkYitt6v4ClAYiB_wzOonzYujbKB0gXutyZtKmApCD4yXp7wTsGUfCSRnSZg-kboS9BwPXvbeaQdrJ9b6nGs4Zv9w4zjGJdIg392GcjQLyTF8zFzRfa4ogHBp24Rgph28OQyQUi56pC2N5yAn1QQE9rFae3voZxRaSRzmRh40hcgid8Mb2s7F8C6JMIk_H-HE_2PbOcFLhu9wnGFjc"/>
+                    <div class="absolute inset-0 bg-black/20 opacity-0 group-hover:opacity-100 transition-opacity flex items-end p-10 pointer-events-none">
+                        <div class="text-white">
+                            <p class="font-label-sm uppercase tracking-widest mb-2">Jakarta, 2023</p>
+                            <h4 class="font-headline-md">The Royal Javanese Heritage of Adisti &amp; Reza</h4>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-span-12 md:col-span-4 grid grid-rows-2 gap-gutter">
+                    <div class="rounded-[24px] overflow-hidden group reveal-up relative h-[288px]" style="transition-delay: 200ms;">
+                        <img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-1000" alt="Javanese bridal hands with jasmine" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC5WaBvHQs4nXj3CG3Y3ecXhW6i0Wyq4Sy9YN2kGf2u5RN6skkdNIl1ZufaQWNw4RvwdyzZlDUZiRn2i1cWstENYewVyA6tKNI6tXYboeYn1_fwnjYKEfOVE7qcrNTwKzCPgD_OHmoC31B9nID7ucg9kFK6CCByHLo1xqa-h_g2yYnizcPmT7HkcqGTrhhZj7F0A7Z9PAZbBNNDIpl13eJMfl9wOF6BRFkntrq9HUOlllzrwPITIu-GjIU8UKzyAv1ghheTtKxwEe8"/>
+                    </div>
+                    <div class="rounded-[24px] overflow-hidden group reveal-up relative h-[288px]" style="transition-delay: 300ms;">
+                        <img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-1000" alt="Outdoor wedding marquee at twilight" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDFTwsgiVPG1FuEbAW6gV2qfqu7EIjCxfJ7BpB6p5FgJoi-_NPIj2Qze8Z-Iu581JradHZKwtPl1i-GOy93guoWXPHZ5Cm8Ck4AImomcWQrWafBv4vjp72oBgHA3B1njn3KuQxKc6PJFdsCAoJ3BKdsM4IiBkY34gH7wyIQOkKb5jRzg-pcnJpvZiOZOyyk1jMV92jvygObP97yODSFABSc0hyiYqQPMPbg6X9LMuUVeHhvJA8RHV_y4ey-_jbLbDcO8xcF7XTGOMw"/>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us -->
+    <section class="py-xl bg-surface-container">
+        <div class="max-w-container-max mx-auto px-gutter text-center mb-xl reveal-up">
+            <h2 class="font-headline-lg text-headline-lg">Mengapa Samaradana?</h2>
+        </div>
+        <div class="max-w-container-max mx-auto px-gutter grid grid-cols-1 md:grid-cols-4 gap-md">
+            <div class="text-center p-6 reveal-up" style="transition-delay: 100ms;">
+                <span class="material-symbols-outlined text-4xl text-accent-gold mb-4">diamond</span>
+                <h4 class="font-label-md uppercase tracking-widest mb-3">Kualitas Tanpa Kompromi</h4>
+                <p class="text-sm text-on-surface-variant">Kami hanya bekerja dengan vendor kurasi terbaik di industrinya.</p>
+            </div>
+            <div class="text-center p-6 reveal-up" style="transition-delay: 200ms;">
+                <span class="material-symbols-outlined text-4xl text-accent-gold mb-4">history_edu</span>
+                <h4 class="font-label-md uppercase tracking-widest mb-3">Pakar Budaya</h4>
+                <p class="text-sm text-on-surface-variant">Memahami filosofi mendalam di balik setiap prosesi adat Nusantara.</p>
+            </div>
+            <div class="text-center p-6 reveal-up" style="transition-delay: 300ms;">
+                <span class="material-symbols-outlined text-4xl text-accent-gold mb-4">psychology_alt</span>
+                <h4 class="font-label-md uppercase tracking-widest mb-3">Perhatian Detail</h4>
+                <p class="text-sm text-on-surface-variant">Dari aroma ruangan hingga koordinasi mikro, tak ada yang terlewat.</p>
+            </div>
+            <div class="text-center p-6 reveal-up" style="transition-delay: 400ms;">
+                <span class="material-symbols-outlined text-4xl text-accent-gold mb-4">support_agent</span>
+                <h4 class="font-label-md uppercase tracking-widest mb-3">Concierge Pribadi</h4>
+                <p class="text-sm text-on-surface-variant">Pendampingan personal yang responsif dan menenangkan di setiap saat.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="py-xl bg-surface overflow-hidden">
+        <div class="max-w-container-max mx-auto px-gutter grid grid-cols-1 md:grid-cols-12 gap-xl items-center">
+            <div class="md:col-span-4 reveal-up">
+                <span class="text-accent-gold font-label-md uppercase tracking-[0.2em] mb-4 block">Testimoni</span>
+                <h2 class="font-headline-lg text-headline-lg mb-8">Apa yang Mereka Rasakan</h2>
+                <div class="flex gap-4">
+                    <button class="w-12 h-12 border border-outline-variant rounded-full flex items-center justify-center hover:bg-accent-gold hover:text-white transition-colors" aria-label="Previous Testimonial">
+                        <span class="material-symbols-outlined">west</span>
+                    </button>
+                    <button class="w-12 h-12 border border-outline-variant rounded-full flex items-center justify-center hover:bg-accent-gold hover:text-white transition-colors" aria-label="Next Testimonial">
+                        <span class="material-symbols-outlined">east</span>
+                    </button>
+                </div>
+            </div>
+            <div class="md:col-span-8">
+                <div class="flex gap-gutter overflow-x-auto pb-10 scrollbar-hide snap-x">
+                    <div class="min-w-[320px] md:min-w-[500px] bg-surface-container-low p-10 rounded-[32px] snap-center soft-shadow">
+                        <span class="material-symbols-outlined text-accent-gold text-5xl mb-6" style="font-variation-settings: 'FILL' 1;">format_quote</span>
+                        <p class="text-body-lg italic mb-8">"Samaradana mengubah kecemasan kami menjadi ketenangan total. Setiap detail adat Jawa yang rumit dijalankan dengan sempurna tanpa cela. Truly a luxury experience."</p>
+                        <div class="flex items-center gap-4">
+                            <div class="w-12 h-12 rounded-full bg-outline-variant overflow-hidden">
+                                <img alt="Andini &amp; Bram" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDygR2q5WkWc25XSTOmQ4EX0ots-kmJ7uAXg3yxNpqaiFSL3rToxPah0V66awKRgu2xYlRBvYN9RDzykiGEA_3rNxlkT_UbrRTQRZuSQtmgfvhMlynRzWHVoSebCeDjFWP_1h8My6zUgxUtQqbAdn1_IZ1UTelRnBtlfYAWYn0qP9-qW4LP60r1VieojK7qTqsX73clzvSMw6YbLVN0YEtdd9KTFuY8-woLuUv0e5QZIbVvjc1uXAa2Yd7rXaduCIh9ayhteKWrp1g"/>
+                            </div>
+                            <div>
+                                <h5 class="font-label-md uppercase">Andini &amp; Bram</h5>
+                                <p class="text-xs text-on-surface-variant">Royal Javanese Wedding, 2023</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="min-w-[320px] md:min-w-[500px] bg-surface-container-low p-10 rounded-[32px] snap-center soft-shadow">
+                        <span class="material-symbols-outlined text-accent-gold text-5xl mb-6" style="font-variation-settings: 'FILL' 1;">format_quote</span>
+                        <p class="text-body-lg italic mb-8">"Pendampingan dari hari pertama sangat profesional. Mereka tidak hanya sebagai EO, tapi seperti keluarga yang sangat mengerti apa yang kami inginkan."</p>
+                        <div class="flex items-center gap-4">
+                            <div class="w-12 h-12 rounded-full bg-outline-variant overflow-hidden">
+                                <img alt="Siska &amp; Rizky" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBfdQ9Kz5djIB2X8yAnxQdt8cF5nT45CwyykjsL8vfklD2WgjrRxPlh_If0g1oOo0_w4sHBpJmKZOXCLOhr8QJxouhquni0jSDPNX6z3g_zSquxXXeZY5Ws5KiTbfCCCXp-j3cI-n0nn0czApuxSQMyHFMqPuI7fnkR8PCr844z_nhAYBWq2gWs88NvgG83vj4pDszBRnBtmAYshjhU6HvfMLNYGDk_gi82q0HURFEaaWPBzz4ziPs9Ludl3NT9OZOYxQHpn230ZIs"/>
+                            </div>
+                            <div>
+                                <h5 class="font-label-md uppercase">Siska &amp; Rizky</h5>
+                                <p class="text-xs text-on-surface-variant">Modern Muslim Wedding, 2024</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Banner -->
+    <section class="py-xl bg-secondary-container relative overflow-hidden">
+        <div class="absolute inset-0 opacity-10 pointer-events-none">
+            <div class="w-full h-full bg-[radial-gradient(#C8A86B_1px,transparent_1px)] [background-size:20px_20px]"></div>
+        </div>
+        <div class="max-w-container-max mx-auto px-gutter text-center relative z-10 reveal-up">
+            <h2 class="font-headline-lg text-headline-lg mb-8">Siap Merencanakan Hari Bahagia Anda?</h2>
+            <p class="text-body-lg text-on-secondary-container max-w-2xl mx-auto mb-10">
+                Mari berdiskusi tentang bagaimana kami dapat membantu mewujudkan perayaan yang akan dikenang sepanjang masa.
+            </p>
+            <a href="contact.html" class="bg-[#C8A86B] text-white px-12 py-5 rounded-full font-label-md text-label-md uppercase tracking-widest shadow-xl hover:scale-105 transition-all inline-block text-center">
+                Mulai Konsultasi Gratis
+            </a>
+        </div>
+    </section>
+
+    <!-- Footer Placeholder -->
+    <footer id="footer-container" class="bg-surface-container-low py-xl"></footer>
+
+    <!-- WhatsApp Floating Button -->
+    <div class="fixed bottom-6 right-6 z-50 flex flex-col items-end gap-2 group">
+        <div class="bg-surface px-4 py-2 rounded-lg shadow-xl mb-2 opacity-0 group-hover:opacity-100 transition-opacity pointer-events-none">
+            <p class="text-xs font-label-sm uppercase tracking-widest text-accent-gold">Samaradana Concierge</p>
+            <p class="text-[10px] text-on-surface-variant">Ready to assist your dream wedding</p>
+        </div>
+        <a class="bg-primary text-on-primary p-4 rounded-full flex items-center justify-center shadow-xl hover:scale-110 transition-transform duration-300 animate-bounce" href="https://wa.me/62215558899" target="_blank" rel="noopener noreferrer">
+            <span class="material-symbols-outlined text-3xl">chat</span>
+        </a>
+    </div>
+
+    <!-- Scripts -->
+    <script src="js/components.js"></script>
+    <script src="js/app.js"></script>
+</body>
+</html>
